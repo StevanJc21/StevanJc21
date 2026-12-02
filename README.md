@@ -2,7 +2,7 @@
    <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
 </div>
 
-## Hola soy DataJime 👋 | Ingeniero de sistemas | Aprendis en analisis de datos📊
+## Hola soy DataJime 👋 | Ingeniero de sistemas |
 ![Snake animation](https://raw.githubusercontent.com/StevanJc21/StevanJc21/output/github-contribution-grid-snake.svg)
 
 <div align="center">
